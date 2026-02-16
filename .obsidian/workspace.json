@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux Realms/Domain Joined Linux Host Enumeration.md",
+                "file": "Misc/Boxes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Domain Joined Linux Host Enumeration"
+              "title": "Boxes"
             }
           }
         ]
@@ -185,6 +185,12 @@
   },
   "active": "dd39f0fa9f773030",
   "lastOpenFiles": [
+    "Enumeration/Service Enumeration/SMB Enumeration/Navigating Shares.md",
+    "Misc/Boxes.md",
+    "Misc",
+    "Misc/Exploit Ideas/Silver Delegation.md",
+    "Linux Realms/Domain Joined Linux Host Enumeration.md",
+    "Misc/Exploit Ideas",
     "FootHolds/AS-REP Roast.md",
     "Exploits/Exploits Authenticated/Delegation Attacks/Unconstrained Delegation.md",
     "Exploits/Exploits Authenticated/ADCS/ESC1.md",
@@ -196,7 +202,6 @@
     "FootHolds/LDAP NULL Bind.md",
     "FootHolds/RPC Null Session.md",
     "Enumeration/Active Directory Enumeration/DACL Enumeration/Enumerate Users DACLs On Other Users.md",
-    "Linux Realms/Domain Joined Linux Host Enumeration.md",
     "Enumeration/Standard Windows Host Enumeration.md",
     "Untitled 2",
     "Untitled 1",
@@ -213,13 +218,8 @@
     "Exploits/Exploits Authenticated/WMIExec.md",
     "Enumeration/Service Enumeration/SQL Server Enumeration/Fingerprinting.md",
     "Enumeration/Service Enumeration/SQL Server Enumeration/DB Enumeration.md",
-    "Exploits/Exploits Authenticated/SQLServer NTLM.md",
-    "Exploits/Exploits Authenticated/SQL Server OPENROWSET Local File Read.md",
-    "Exploits/Exploits Authenticated/SQL Server xp_cmdshell.md",
     "Enumeration/Service Enumeration/RPC Enumeration",
     "Enumeration/Service Enumeration/SQL Server Enumeration",
-    "Exploits/Exploits Authenticated/Kerberos/Kerberos Forgery",
-    "FootHolds/LLMNR Poisoning",
-    "FootHolds/Password Spraying/List Creation/User Lists"
+    "Exploits/Exploits Authenticated/Kerberos/Kerberos Forgery"
   ]
 }

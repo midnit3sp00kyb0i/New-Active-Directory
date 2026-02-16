@@ -35,6 +35,13 @@ Download files with smbmap:
 ```shell-session
 smbmap -H 10.129.14.128 --download "notes\note.txt"
 ```
+Download everything from a share:
+```
+smbclient "\\\\10.10.10.100\\Replication"  
+recurse on  
+prompt off  
+mget *
+```
 # From Windows
 List all shares on a domain:
 ```
